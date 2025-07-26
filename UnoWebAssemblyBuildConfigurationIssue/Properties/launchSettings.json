@@ -11,6 +11,7 @@
     // This profile is first in order for dotnet run to pick it up by default
     "UnoWebAssemblyBuildConfigurationIssue (WebAssembly)": {
       "commandName": "Project",
+      "compatibleTargetFramework": "browserwasm",
       "dotnetRunMessages": true,
       "launchBrowser": true,
       "applicationUrl": "http://localhost:5000",
