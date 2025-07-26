@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "UnoWebAssemblyBuildConfigurationIssue",
+  "display": "standalone",
+  "name": "UnoWebAssemblyBuildConfigurationIssue",
+  "short_name": "UnoWebAssemblyBuildConfigurationIssue",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
