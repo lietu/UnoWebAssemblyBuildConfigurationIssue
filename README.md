@@ -25,3 +25,5 @@ So I tried to edit the run/debug configuration and changed the target framework 
 Afterwards attempts to run the project work fine, but the configuration doesn't seem to want to stick.
 
 However, if I edit [UnoWebAssemblyBuildConfigurationIssue/Properties/launchSettings.json](UnoWebAssemblyBuildConfigurationIssue/Properties/launchSettings.json) and add `"compatibleTargetFramework": "browserwasm"` to the WebAssembly target, and restart Rider, clicking "Run" just works.
+
+And it seems the configuration in Rider is not needed at all if I just keep the `launchSettings.json` change.
